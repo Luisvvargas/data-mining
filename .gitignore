@@ -1,0 +1,22 @@
+# Sistema
+.DS_Store
+
+# Jupyter y Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Credenciales
+.env
+*.pem
+*.key
+kaggle.json
+
+# Archivos generados al ejecutar la Etapa 1
+Operacion_Cazadores_de_Bots/Etapa_1_Limpieza_y_Auditoria/maestro_usuarios_limpio.csv
+Operacion_Cazadores_de_Bots/Etapa_1_Limpieza_y_Auditoria/red_interacciones_limpia.csv
